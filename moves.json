@@ -1,0 +1,45 @@
+{
+    "tackle" : {
+        "acc" : 100,
+        "type" : "nrm",
+        "pwr" : 40, 
+        "maxPp" : 35,
+        "pp" : 35
+    },
+    "ember" : {
+        "acc" : 100,
+        "type" : "fir",
+        "pwr" : 40,
+        "maxPp" : 25,
+        "pp" : 25
+    },
+    "water gun" : {
+        "acc" : 100,
+        "type" : "wtr",
+        "pwr" : 40,
+        "maxPp" : 25,
+        "pp" : 25
+    },
+    "vine whip" : {
+        "acc" : 100,
+        "type" : "fir",
+        "pwr" : 45,
+        "maxPp" : 25,
+        "pp" : 25
+    },
+    "thunder shock" : {
+        "acc": 100,
+        "type": "elc",
+        "pwr": 40,
+        "maxPp": 30,
+        "pp": 30
+    },
+    "string shot" : {
+        "acc" : 95,
+        "type" : "bug",
+        "pwr" : 0, 
+        "maxPp" : 40,
+        "pp" : 40,
+        "mod" : {"spd" : -1}
+    }
+}

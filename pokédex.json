@@ -1,0 +1,73 @@
+{
+    "pikachu": {
+        "type": "elc",
+        "atk" : 55,
+        "def" : 30,
+        "speed": 90,
+        "maxHp": 35,
+        "hp" : 35,
+        "moves": {
+            "tackle": 1,
+            "thunderShock": 5
+        }
+    },
+    "charmander": {
+        "type": "fir",
+        "atk" : 52,
+        "def" : 43,
+        "speed": 65,
+        "maxHp": 39,
+        "hp" : 39,
+        "moves": {
+            "tackle": 1,
+            "ember" : 3
+        }
+    },
+    "squirtle": {
+        "type": "wtr",
+        "atk" : 48,
+        "def" : 65,
+        "speed": 43,
+        "maxHp": 44,
+        "hp" : 44,
+        "moves": {
+            "tackle": 1,
+            "water gun" : 3
+        }
+    },
+    "bulbasaur": {
+        "type": "grs",
+        "atk" : 49,
+        "def" : 49,
+        "speed": 45,
+        "maxHp": 45,
+        "hp" : 45,
+        "moves": {
+            "tackle": 1,
+            "vine whip" : 7
+        }
+    },
+    "zigzagoon": {
+        "type": "nrm",
+        "atk" : 30,
+        "def" : 41,
+        "speed": 60,
+        "maxHp": 38,
+        "hp" : 38,
+        "moves": {
+            "tackle": 1
+        }
+    },
+    "wurmple": {
+        "type": "nrm",
+        "atk" : 45,
+        "def" : 35,
+        "speed": 20,
+        "maxHp": 45,
+        "hp" : 45,
+        "moves": {
+            "tackle": 1,
+            "string shot" : 1
+        }
+    }
+}

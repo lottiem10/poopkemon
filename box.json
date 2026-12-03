@@ -1,0 +1,26 @@
+{
+    "pikachu" : {
+        "lv" : 5,
+        "moves" : ["tackle", "thunder shock"]
+    },
+    "charmander" : {
+        "lv" : 4,
+        "moves" : ["tackle", "ember"]
+    },
+    "bulbasaur" : {
+        "lv" : 4,
+        "moves" : ["tackle", "vine whip"]
+    },
+    "squirtle" : {
+        "lv" : 4,
+        "moves" : ["tackle", "water gun"]
+    },
+    "wurmple" : {
+        "lv" : 4,
+        "moves" : ["tackle", "string shot"]
+    },
+    "zigzagoon" : {
+        "lv" : 4,
+        "moves" : ["tackle"]
+    }
+}
